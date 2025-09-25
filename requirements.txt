@@ -1,0 +1,5 @@
+Flask==2.3.3
+stegano==0.11.3
+opencv-python-headless==4.8.0.76
+Pillow==10.0.0
+numpy==1.25.2
